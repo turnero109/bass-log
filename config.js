@@ -4,11 +4,11 @@
 // ===================================================================
 window.BASSLOG_CONFIG = {
   // Your Supabase project URL, e.g. 'https://abcdefghijklm.supabase.co'
-  SUPABASE_URL: 'PASTE-YOUR-PROJECT-URL-HERE',
+  SUPABASE_URL: 'https://quohvctahmnztdxspobz.supabase.co',
 
   // Your publishable key (starts sb_publishable_…) or the older "anon public" key.
   // This key is safe to put here: the database rules stop anyone outside your group.
-  SUPABASE_KEY: 'PASTE-YOUR-PUBLISHABLE-KEY-HERE',
+  SUPABASE_KEY: 'sb_publishable_MAQ-xS0BWOvCQza0jNuaLg_V4QFmOuQ',
 
   // Name shown at the top of the app.
   APP_NAME: 'Bass Log',
